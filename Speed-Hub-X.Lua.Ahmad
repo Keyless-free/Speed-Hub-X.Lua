@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Keyless-free/SpeedhubX.Ahmad/refs/heads/main/Speed-Hub-X.Lua"))()
